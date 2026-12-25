@@ -1,0 +1,61 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  sanity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Python syntax check
+        run: python -m py_compile tools/android/bench_suite_run.py
+
+      - name: Validate benchmark matrix JSON
+        run: |
+          python - <<'PY'
+          import json
+          import pathlib
+
+          p = pathlib.Path("app/src/main/assets/benchmark_suite_matrix.json")
+          assert p.exists(), f"missing file: {p}"
+
+          data = json.loads(p.read_text(encoding="utf-8"))
+          configs = data.get("configs")
+          assert isinstance(configs, list) and configs, "configs must be a non-empty list"
+
+          for i, c in enumerate(configs):
+              assert isinstance(c, dict), f"config item {i} must be an object"
+              for k in ("collision", "math", "prepare", "draw"):
+                  assert k in c, f"missing {k} in item {i}"
+              assert 0 <= int(c["collision"]) <= 2, f"collision out of range in item {i}"
+              assert 0 <= int(c["math"]) <= 1, f"math out of range in item {i}"
+              assert 0 <= int(c["prepare"]) <= 2, f"prepare out of range in item {i}"
+              assert 0 <= int(c["draw"]) <= 1, f"draw out of range in item {i}"
+
+          print("OK configs:", len(configs))
+          PY
+
+      - name: bench_suite_run dry-run
+        run: python tools/android/bench_suite_run.py --dry-run
+
+  android-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Build the debug APK
+        run: ./gradlew --no-daemon :app:assembleDebug

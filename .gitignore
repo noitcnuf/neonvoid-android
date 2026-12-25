@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Build / run artifacts and logs
+artifacts/
+*.trace
+*.log
+battery_dump.txt
+full_processes.txt
+Project_Source_Code.txt

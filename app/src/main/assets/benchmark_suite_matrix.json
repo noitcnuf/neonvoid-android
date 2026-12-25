@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "description": "Canonical benchmark suite matrix shared by app and tools/android scripts.",
+  "defaults": {
+    "framesPerRun": 120,
+    "multiplierIndex": 2
+  },
+  "configs": [
+    {
+      "collision": 0,
+      "math": 0,
+      "prepare": 0,
+      "draw": 0,
+      "label": "SAT+Precise+CPU_Scalar+Standard"
+    },
+    {
+      "collision": 0,
+      "math": 0,
+      "prepare": 0,
+      "draw": 1,
+      "label": "SAT+Precise+CPU_Scalar+Lookup"
+    },
+    {
+      "collision": 0,
+      "math": 0,
+      "prepare": 1,
+      "draw": 0,
+      "label": "SAT+Precise+CPU_SIMD+Standard"
+    },
+    {
+      "collision": 0,
+      "math": 0,
+      "prepare": 1,
+      "draw": 1,
+      "label": "SAT+Precise+CPU_SIMD+Lookup"
+    },
+    {
+      "collision": 0,
+      "math": 0,
+      "prepare": 2,
+      "draw": 0,
+      "label": "SAT+Precise+GPU_Compute+Standard"
+    },
+    {
+      "collision": 0,
+      "math": 0,
+      "prepare": 2,
+      "draw": 1,
+      "label": "SAT+Precise+GPU_Compute+Lookup"
+    },
+    {
+      "collision": 0,
+      "math": 1,
+      "prepare": 0,
+      "draw": 0,
+      "label": "SAT+FastLut+CPU_Scalar+Standard"
+    },
+    {
+      "collision": 0,
+      "math": 1,
+      "prepare": 0,
+      "draw": 1,
+      "label": "SAT+FastLut+CPU_Scalar+Lookup"
+    },
+    {
+      "collision": 0,
+      "math": 1,
+      "prepare": 1,
+      "draw": 0,
+      "label": "SAT+FastLut+CPU_SIMD+Standard"
+    },
+    {
+      "collision": 0,
+      "math": 1,
+      "prepare": 1,
+      "draw": 1,
+      "label": "SAT+FastLut+CPU_SIMD+Lookup"
+    },
+    {
+      "collision": 0,
+      "math": 1,
+      "prepare": 2,
+      "draw": 0,
+      "label": "SAT+FastLut+GPU_Compute+Standard"
+    },
+    {
+      "collision": 0,
+      "math": 1,
+      "prepare": 2,
+      "draw": 1,
+      "label": "SAT+FastLut+GPU_Compute+Lookup"
+    },
+    {
+      "collision": 1,
+      "math": 0,
+      "prepare": 0,
+      "draw": 0,
+      "label": "Circle+Precise+CPU_Scalar+Standard"
+    },
+    {
+      "collision": 1,
+      "math": 0,
+      "prepare": 0,
+      "draw": 1,
+      "label": "Circle+Precise+CPU_Scalar+Lookup"
+    },
+    {
+      "collision": 1,
+      "math": 0,
+      "prepare": 1,
+      "draw": 0,
+      "label": "Circle+Precise+CPU_SIMD+Standard"
+    },
+    {
+      "collision": 1,
+      "math": 0,
+      "prepare": 1,
+      "draw": 1,
+      "label": "Circle+Precise+CPU_SIMD+Lookup"
+    },
+    {
+      "collision": 1,
+      "math": 0,
+      "prepare": 2,
+      "draw": 0,
+      "label": "Circle+Precise+GPU_Compute+Standard"
+    },
+    {
+      "collision": 1,
+      "math": 0,
+      "prepare": 2,
+      "draw": 1,
+      "label": "Circle+Precise+GPU_Compute+Lookup"
+    },
+    {
+      "collision": 1,
+      "math": 1,
+      "prepare": 0,
+      "draw": 0,
+      "label": "Circle+FastLut+CPU_Scalar+Standard"
+    },
+    {
+      "collision": 1,
+      "math": 1,
+      "prepare": 0,
+      "draw": 1,
+      "label": "Circle+FastLut+CPU_Scalar+Lookup"
+    },
+    {
+      "collision": 1,
+      "math": 1,
+      "prepare": 1,
+      "draw": 0,
+      "label": "Circle+FastLut+CPU_SIMD+Standard"
+    },
+    {
+      "collision": 1,
+      "math": 1,
+      "prepare": 1,
+      "draw": 1,
+      "label": "Circle+FastLut+CPU_SIMD+Lookup"
+    },
+    {
+      "collision": 1,
+      "math": 1,
+      "prepare": 2,
+      "draw": 0,
+      "label": "Circle+FastLut+GPU_Compute+Standard"
+    },
+    {
+      "collision": 1,
+      "math": 1,
+      "prepare": 2,
+      "draw": 1,
+      "label": "Circle+FastLut+GPU_Compute+Lookup"
+    },
+    {
+      "collision": 2,
+      "math": 0,
+      "prepare": 0,
+      "draw": 0,
+      "label": "CCD+Precise+CPU_Scalar+Standard"
+    },
+    {
+      "collision": 2,
+      "math": 0,
+      "prepare": 0,
+      "draw": 1,
+      "label": "CCD+Precise+CPU_Scalar+Lookup"
+    },
+    {
+      "collision": 2,
+      "math": 0,
+      "prepare": 1,
+      "draw": 0,
+      "label": "CCD+Precise+CPU_SIMD+Standard"
+    },
+    {
+      "collision": 2,
+      "math": 0,
+      "prepare": 1,
+      "draw": 1,
+      "label": "CCD+Precise+CPU_SIMD+Lookup"
+    },
+    {
+      "collision": 2,
+      "math": 0,
+      "prepare": 2,
+      "draw": 0,
+      "label": "CCD+Precise+GPU_Compute+Standard"
+    },
+    {
+      "collision": 2,
+      "math": 0,
+      "prepare": 2,
+      "draw": 1,
+      "label": "CCD+Precise+GPU_Compute+Lookup"
+    },
+    {
+      "collision": 2,
+      "math": 1,
+      "prepare": 0,
+      "draw": 0,
+      "label": "CCD+FastLut+CPU_Scalar+Standard"
+    },
+    {
+      "collision": 2,
+      "math": 1,
+      "prepare": 0,
+      "draw": 1,
+      "label": "CCD+FastLut+CPU_Scalar+Lookup"
+    },
+    {
+      "collision": 2,
+      "math": 1,
+      "prepare": 1,
+      "draw": 0,
+      "label": "CCD+FastLut+CPU_SIMD+Standard"
+    },
+    {
+      "collision": 2,
+      "math": 1,
+      "prepare": 1,
+      "draw": 1,
+      "label": "CCD+FastLut+CPU_SIMD+Lookup"
+    },
+    {
+      "collision": 2,
+      "math": 1,
+      "prepare": 2,
+      "draw": 0,
+      "label": "CCD+FastLut+GPU_Compute+Standard"
+    },
+    {
+      "collision": 2,
+      "math": 1,
+      "prepare": 2,
+      "draw": 1,
+      "label": "CCD+FastLut+GPU_Compute+Lookup"
+    }
+  ]
+}
